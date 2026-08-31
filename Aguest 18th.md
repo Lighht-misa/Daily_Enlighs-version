@@ -1,4 +1,4 @@
-#Today is Aguest 18th
+# Today is Aguest 18th
 ## I‘ve been hitting the gym a lot lately,and today was no exception.
 I first watched a movie at an internet cafe,got a visa processed,and then went to work out.
 This moive called the butterfly effect,specical one.
